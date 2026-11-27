@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- versionCode / versionName / min+target SDK are set by build.sh (aapt2 link). -->
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    package="org.cyberspace7.wom">
+
+    <!-- No INTERNET: the game is served from inside the APK (WebView request interception),
+         so nothing here can reach the network. Links in slot descriptions open the browser. -->
+    <!-- pin clicks and the rare-slot heartbeat (navigator.vibrate, see Bridge.vibrate) -->
+    <uses-permission android:name="android.permission.VIBRATE" />
+
+    <queries>
+        <intent><action android:name="android.intent.action.TTS_SERVICE" /></intent>
+        <intent>
+            <action android:name="android.intent.action.VIEW" />
+            <data android:scheme="https" />
+        </intent>
+    </queries>
+
+    <application
+        android:label="@string/app_name"
+        android:icon="@mipmap/ic_launcher"
+        android:roundIcon="@mipmap/ic_launcher"
+        android:theme="@style/Wom"
+        android:allowBackup="false"
+        android:hasFragileUserData="true"
+        android:supportsRtl="true">
+        <!-- portrait on phones (upstream's layout doesn't fit 360 px tall); Android 16 ignores
+             the lock on tablets and foldables, where landscape has room -->
+        <activity
+            android:name=".MainActivity"
+            android:exported="true"
+            android:launchMode="singleTask"
+            android:screenOrientation="sensorPortrait"
+            android:configChanges="orientation|screenSize|screenLayout|smallestScreenSize|keyboard|keyboardHidden|navigation|uiMode|density|fontScale"
+            android:windowSoftInputMode="adjustResize">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+    </application>
+</manifest>

@@ -1,0 +1,5 @@
+/* Wheel of Misfortune on Android: small layout tweaks for the app, loaded after upstream's
+   css/wom.css (Files.java adds the <link>). Served as android/app.css. */
+
+/* a little more air between the clock and the header (the title, top left) */
+.bar { padding-top: calc(max(20px, env(safe-area-inset-top)) + var(--clock-h) + var(--clock-gap)); }

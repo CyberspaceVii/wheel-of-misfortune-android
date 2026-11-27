@@ -6,11 +6,11 @@
 
 Topics: adult party game, couples game, kinky BDSM and S&M game, dare wheel, spin the wheel, truth or dare for adults, offline Android app, APK, WebView, Piper TTS.
 
-## Install
+## Download
 
-Every release is listed on the [releases page](https://github.com/CyberspaceVii/wheel-of-misfortune-android/releases), with the APK's SHA-256 in the notes.
+**[wheel-of-misfortune.apk](https://github.com/CyberspaceVii/wheel-of-misfortune-android/releases/latest/download/wheel-of-misfortune.apk)** (latest release, about 35 MB). Every release is listed on the [releases page](https://github.com/CyberspaceVii/wheel-of-misfortune-android/releases), with the APK's SHA-256 in the notes.
 
-1. Get the APK from a release on the phone, open it, and allow your browser or file manager to install apps when Android asks.
+1. Download the APK on the phone, open it, and allow your browser or file manager to install apps when Android asks.
 2. Or install from a computer: `adb install -r wheel-of-misfortune.apk`.
 
 Needs Android 11 or newer. It isn't in the Play Store.
